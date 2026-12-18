@@ -43,7 +43,7 @@
   website: https://www.linkedin.com/in/ashishraniwala/
 
 - name: Ashlie Martinez
-  last_coauthored: 2018
+  last_coauthored: 2019
   website: https://www.linkedin.com/in/ashlie-martinez/
 
 - name: Aws Albarghouthi
@@ -52,7 +52,7 @@
 
 - name: Chao-Yuan Wu
   last_coauthored: 2021
-  website:
+  website: 
 
 - name: Cheng Huang
   last_coauthored: 2025
@@ -64,35 +64,35 @@
 
 - name: Dahlia Malkhi
   last_coauthored: 2021
-  website:
+  website: https://malkhi.com/about/
 
 - name: Dhathri Purohith
   last_coauthored: 2017
-  website:
+  website: https://www.linkedin.com/in/dhathri-purohith/ 
 
 - name: Dixin Tang
-  last_coauthored: 2025
+  last_coauthored: 2027
   website: https://dx-tang.github.io
 
 - name: Emmett Witchel
-  last_coauthored: 2025
+  last_coauthored: 2027
   website: https://www.cs.utexas.edu/~witchel/
 
 - name: Eric Lee
   last_coauthored: 2018
-  website:
+  website: 
 
 - name: Eric Schkufza
   last_coauthored: 2016
-  website:
+  website: 
 
 - name: Evan Kaminsky
   last_coauthored: 2018
-  website:
+  website: 
 
 - name: Gilad Oved
   last_coauthored: 2018
-  website:
+  website: 
 
 - name: Greg Ganger
   last_coauthored: 2021
@@ -108,7 +108,7 @@
 
 - name: Harshad Shirwadkar
   last_coauthored: 2021
-  website:
+  website: 
 
 - name: Haryadi S Gunawi
   last_coauthored: 2025
@@ -118,17 +118,21 @@
   last_coauthored: 2025
   website: https://www.microsoft.com/en-us/research/people/hleblanc/
 
+- name: Hayley Leblanc
+  last_coauthored: 2025
+  website: https://www.microsoft.com/en-us/research/people/hleblanc/
+
 - name: Himanshu Chauhan
   last_coauthored: 2016
-  website:
+  website: 
 
 - name: Ian Neal
-  last_coauthored: 2018
-  website:
+  last_coauthored: 2019
+  website: 
 
 - name: Irina Calciu
   last_coauthored: 2016
-  website:
+  website: 
 
 - name: Ittai Abraham
   last_coauthored: 2018
@@ -152,11 +156,11 @@
 
 - name: Janardhan Kulkarni
   last_coauthored: 2022
-  website:
+  website: 
 
 - name: Jason Haga
   last_coauthored: 2022
-  website:
+  website: 
 
 - name: Jayashree Mohan
   last_coauthored: 2022
@@ -164,7 +168,7 @@
 
 - name: Jivko Sinapov
   last_coauthored: 2017
-  website:
+  website: 
 
 - name: John Bent
   last_coauthored: 2025
@@ -172,7 +176,7 @@
 
 - name: Jos{\'e
   last_coauthored: 2022
-  website:
+  website: 
 
 - name: Kemas Wiharja
   last_coauthored: 2025
@@ -180,11 +184,11 @@
 
 - name: Kimberly Keeton
   last_coauthored: 2022
-  website:
+  website: 
 
 - name: Lanyue Lu
   last_coauthored: 2017
-  website:
+  website: 
 
 - name: Madan Musuvathi
   last_coauthored: 2023
@@ -192,15 +196,15 @@
 
 - name: Marcos K. Aguilera
   last_coauthored: 2022
-  website:
+  website: 
 
 - name: Martin Farach-Colton
   last_coauthored: 2020
-  website:
+  website: 
 
 - name: Matt Halpern
   last_coauthored: 2017
-  website:
+  website: 
 
 - name: Meghan Cowan
   last_coauthored: 2023
@@ -208,7 +212,7 @@
 
 - name: Melissa Wasserman
   last_coauthored: 2020
-  website:
+  website: 
 
 - name: Meng Wang
   last_coauthored: 2025
@@ -216,7 +220,7 @@
 
 - name: Michael Wei
   last_coauthored: 2021
-  website:
+  website: 
 
 - name: Nathan Taylor
   last_coauthored: 2024
@@ -244,23 +248,23 @@
 
 - name: Onur Mutlu
   last_coauthored: 2016
-  website:
+  website: 
 
 - name: Pandian Raju
-  last_coauthored: 2018
-  website:
+  last_coauthored: 2019
+  website: 
 
 - name: Peter Stone
   last_coauthored: 2017
-  website:
+  website: 
 
 - name: Philipp Kraehenbuehl
   last_coauthored: 2021
-  website:
+  website: 
 
 - name: Pratap Subrahmanyam
   last_coauthored: 2016
-  website:
+  website: 
 
 - name: Rachee Singh
   last_coauthored: 2023
@@ -280,18 +284,18 @@
 
 - name: Richard Spillane
   last_coauthored: 2020
-  website:
+  website: 
 
 - name: Rob Johnson
   last_coauthored: 2020
-  website:
+  website: 
 
 - name: Rohan Kadedodi
   last_coauthored: 2021
   website: https://www.linkedin.com/in/rohan-kadekodi-775b4a124/
 
 - name: Rohan Kadekodi
-  last_coauthored: 2019
+  last_coauthored: 2021
   website: https://www.linkedin.com/in/rohan-kadekodi-775b4a124/
 
 - name: Saeed Maleki
@@ -300,15 +304,19 @@
 
 - name: Sanidhya Kashyap
   last_coauthored: 2019
-  website:
+  website: 
 
 - name: Santiago Gonzalez
   last_coauthored: 2017
-  website:
+  website: 
 
 - name: Saurabh Kadekodi
   last_coauthored: 2021
-  website:
+  website: 
+
+- name: Scott Aaronson
+  last_coauthored: 2025
+  website: https://www.scottaaronson.com
 
 - name: Se Kwon Lee
   last_coauthored: 2019
@@ -324,7 +332,7 @@
 
 - name: Sharad Singhal
   last_coauthored: 2022
-  website:
+  website: 
 
 - name: Soujanya Ponnapalli
   last_coauthored: 2022
@@ -332,11 +340,11 @@
 
 - name: Souvik Banerjee
   last_coauthored: 2021
-  website:
+  website: 
 
 - name: Supreeth Shastri
   last_coauthored: 2020
-  website:
+  website: 
 
 - name: Swaminathan Sundararaman
   last_coauthored: 2025
@@ -348,23 +356,27 @@
 
 - name: Thanumalayan Sankaranarayana Pillai
   last_coauthored: 2017
-  website:
+  website: 
 
 - name: Tianyu Cheng
-  last_coauthored: 2018
-  website:
+  last_coauthored: 2019
+  website: 
 
 - name: Todd Mytkowicz
   last_coauthored: 2023
   website: https://www.linkedin.com/in/todd-mytkowicz-960569a
 
+- name: Venkat Arun
+  last_coauthored: 2025
+  website: https://www.cs.utexas.edu/~venkatar/
+
 - name: Vijay Janappa Reddi
   last_coauthored: 2017
-  website:
+  website: 
 
 - name: Vinay Banakar
   last_coauthored: 2020
-  website:
+  website: 
 
 - name: Yan Sun
   last_coauthored: 2025
@@ -375,12 +387,12 @@
   website: https://sites.google.com/view/hey-yeonju
 
 - name: Yibo Huang
-  last_coauthored: 2025
+  last_coauthored: 2027
   website: https://yibo-huang.github.io/
 
 - name: Yige Hu
-  last_coauthored: 2018
-  website:
+  last_coauthored: 2019
+  website: 
 
 - name: Yiheng Tao
   last_coauthored: 2025
@@ -388,15 +400,19 @@
 
 - name: Yougjin Kwon
   last_coauthored: 2018
-  website:
+  website: 
+
+- name: Youngjin Kwon
+  last_coauthored: 2019
+  website: 
 
 - name: Younjin Kwon
   last_coauthored: 2017
-  website:
+  website: 
 
 - name: Yusuke Tanimura
   last_coauthored: 2022
-  website:
+  website: 
 
 - name: Yuyang Huang
   last_coauthored: 2025
@@ -404,7 +420,7 @@
 
 - name: Zachary Keener
   last_coauthored: 2018
-  website:
+  website: 
 
 - name: Zhangyang Wang
   last_coauthored: 2023
@@ -415,5 +431,29 @@
   website: https://zhenyu.gallery/
 
 - name: Zhiting Zhu
-  last_coauthored: 2018
+  last_coauthored: 2019
   website:
+
+- name: Jenny Stinehour
+  last_coauthored: 2027
+  website: https://www.linkedin.com/in/jennystinehour/
+
+- name: Talia Q. Chen
+  last_coauthored: 2026
+  website: https://ttaliacc.github.io/
+
+- name: Daniel Waddington
+  last_coauthored: 2026
+  website: https://www.linkedin.com/in/daniel-waddington-132a96111/
+
+- name: Narangerelt Batsoyol
+  last_coauthored: 2026
+  website: https://www.linkedin.com/in/nara-b-551b08142/
+
+- name: Nitin Mathai
+  last_coauthored: 2026
+  website: https://nitinm25.github.io/
+
+- name: David J. Wu
+  last_coauthored: 2026
+  website: https://www.cs.utexas.edu/~dwu4/index.html

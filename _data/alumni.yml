@@ -81,3 +81,30 @@
   duration: Masters
   info: Apple
   website: https://www.linkedin.com/in/tianyu-cheng-83433566/
+
+- name: Dakshin Devanand
+  photo: dakshin.jpg
+  info: Undergraduate Student
+  website: https://www.dakshindevanand.com/
+
+- name: Angela Walters
+  photo: angela.png
+  info: Undergraduate Student
+  website: https://www.linkedin.com/in/aawalters/
+
+- name: Dorcas Wong
+  photo: dorcas.png
+  duration: Undergraduate Student
+  info: ARM
+  website: https://www.linkedin.com/in/dorcas-wong-157638360
+
+- name: Aditya Sai Prakash
+  info: Undergraduate Student
+  photo: aditya.jpeg
+  website: https://www.linkedin.com/in/aditya-sairam-prakash/
+
+- name: Devon Schwartz
+  duration: Undergraduate Student
+  info: Emerson
+  photo: devon.jpeg
+  website: https://linkedin.com/in/devonschwartz
