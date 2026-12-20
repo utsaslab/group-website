@@ -1,0 +1,73 @@
+---
+title: "Impact"
+layout: gridlay
+permalink: /impact/
+---
+
+# Impact
+
+## Industry and open source
+
+### VMware integrates SplinterDB into vSAN 8.0
+
+[SplinterDB](https://www.usenix.org/conference/atc20/presentation/conway) is a key-value store designed to take advantage of fast NVMe drives. [VMware Research and the vSAN product team](https://blogs.vmware.com/opensource/2022/06/15/introducing-splinterdb-high-performing-key-value-store/) developed its core data structures together. In a [Cornell interview](https://bowers.cornell.edu/news-stories/meet-new-faculty-alex-conway), lead author Alex Conway confirmed that VMware shipped SplinterDB in **vSAN 8.0**.
+
+### Meta accounts for data stalls in recommendation model training
+
+GPUs can sit idle while training data arrives. Our [VLDB 2021 study](https://www.vldb.org/pvldb/vol14/p771-mohan.pdf) showed how to measure two causes separately. **Fetch stalls** occur while the system reads data from storage. **Prep stalls** occur while it prepares the data for training.
+
+[Meta’s engineers (§3.2, reference 57)](https://arxiv.org/pdf/2108.09373#page=4) cite our study when explaining how they balance preprocessing capacity against the risk of leaving GPUs idle. Their Data PreProcessing Service scales the number of workers that prepare data to keep pace with training jobs across Meta’s data centers.
+
+### TiKV reduces writes with compaction guards
+
+In PebblesDB, we introduced *guards* that divide the key space into ranges so the database can reorganize data without rewriting unrelated keys. [TiKV engineer James Zhang](https://dataturbo.medium.com/reduce-45-write-io-for-tikv-by-introducing-compaction-guard-76cab0a9e7c4) describes how his team applied this idea to TiKV. In their bulk insert experiment, **write amplification fell by 45%**.
+
+[TiKV’s implementation](https://github.com/tikv/tikv/blob/master/components/raftstore/src/store/compaction_guard.rs) splits files at Region boundaries. [PingCAP’s configuration guide](https://docs.pingcap.com/tidb/stable/tikv-configuration-file/#enable-compaction-guard) documents where this feature is enabled by default.
+
+### Dgraph and HashiCorp test crash recovery with ALICE
+
+ALICE grew out of [earlier research at UW–Madison coauthored by Vijay Chidambaram](https://www.usenix.org/conference/osdi14/technical-sessions/presentation/pillai). Two database teams adapted the tool to test what happens to stored data after a crash.
+
+* [Dgraph Labs](https://discuss.dgraph.io/t/making-badger-crash-resilient-with-alice-dgraph-blog/1685) used ALICE to find and fix **two crash recovery bugs** in Badger, its key-value store.
+* [HashiCorp](https://github.com/hashicorp/raft-wal/blob/main/alice/README.md) incorporated code from Dgraph’s version of ALICE into its own test suite for Raft’s write-ahead log. The tests cover appending entries and removing them from either end of the log.
+
+### Crash testing uncovers a Btrfs bug
+
+Our [CrashMonkey and ACE tests](https://github.com/utsaslab/crashmonkey/blob/master/newBugs.md) found a case where a directory and its contents disappeared after a crash, even after an application explicitly synced the directory. Btrfs developer Filipe Manana credited our report in [a patch that fixes how Btrfs saves the directory changes](https://www.mail-archive.com/linux-btrfs@vger.kernel.org/msg77875.html).
+
+### Industry research benchmarks
+
+* **Alibaba Cloud** researchers and their university collaborators used [CheckFreq](https://www.usenix.org/conference/fast21/presentation/mohan) as a baseline for [FlowCheck](https://jhc.sjtu.edu.cn/~bjiang/papers/Huang_EuroSys2025_FlowCheck.pdf#page=10). They measured how saving checkpoints affected training time for BERT, RoBERTa, GPT and Llama 2.
+* **Microsoft Research** and collaborators ran our [TACCL](https://www.usenix.org/conference/nsdi23/presentation/shah) code to evaluate [TE-CCL (§6.1)](https://www.sivak.dev/assets/pdf/sigcomm24_teccl.pdf#page=9). They compared how quickly the tools generated communication schedules and how much bandwidth those schedules delivered, checking their estimates on AMD hardware.
+
+## Academic impact
+
+### Research tools and benchmarks
+
+* **Data stalls** were a key concern in the [Mixtera pretraining experiments](https://arxiv.org/pdf/2502.19790#page=12). The researchers cite our study (reference 43) when explaining why they measured tokens per second to check whether changing the mix of training data left GPUs waiting.
+* **PebblesDB** served as a comparison point for other key-value stores. [EvenDB (§5.4)](https://iditkeidar.com/wp-content/uploads/files/ftp/EvenDB.pdf#page=13) compared performance across stores, while [DiffKV](https://www.usenix.org/system/files/atc21-li-yongkun.pdf#page=10) measured how value size affects throughput and write amplification.
+* **CrashMonkey** helped the [F2FSJ researchers](https://www.usenix.org/system/files/osdi25-cui.pdf#page=13) check whether their file system recovered correctly after crashes during file renames, creations and deletions.
+* **SplitFS** was one of the file systems the [KucoFS team](https://www.usenix.org/system/files/fast21-chen-youmin.pdf#page=12) tested with Redis to study the cost of appending and syncing data on persistent memory.
+* **CheckFreq** inspired a baseline in the [ECCHECK evaluation](https://i2.cs.hku.hk/~cwu/papers/gcqi-icdcs25.pdf#page=9). The researchers copied model state from GPU to CPU memory, then wrote it to remote storage while training continued.
+
+### Teaching
+
+The [data engineering chapter of *Introduction to Machine Learning Systems*](https://harvard-edge.github.io/cs249r_book_dev/vol1/04_data_engineering/04_data_engineering.html) uses our measurements across nine vision and audio models to explain how data stalls can dominate training time.
+
+The University of Illinois Urbana-Champaign included PebblesDB and SplinterDB in its [graduate storage systems course](https://ramn.web.illinois.edu/courses/fall22/cs598/schedule.html). The University of Washington used SplitFS to teach [file system design for persistent memory](https://courses.cs.washington.edu/courses/cse550/22au/slides/13-file-systems-discussion.pdf#page=26).
+
+## Citations and GitHub stars
+
+Counts as of December 2026, rounded down to the nearest ten. We list only counts of 100 or more. Each count links to the paper’s OpenAlex record or the project’s GitHub repository. A dash means no figure is listed.
+
+| Work | Citations | GitHub stars |
+|:-----|----------:|-------------:|
+| PebblesDB | [380+](https://openalex.org/works/W2764131694) | [520+](https://github.com/utsaslab/pebblesdb) |
+| SplitFS | [230+](https://openalex.org/works/W2973470836) | [170+](https://github.com/utsaslab/SplitFS) |
+| CheckFreq | [230+](https://openalex.org/works/W3115029474) | — |
+| Data Stalls | [200+](https://openalex.org/works/W3043413334) | — |
+| RECIPE | [200+](https://openalex.org/works/W2975438130) | [190+](https://github.com/utsaslab/RECIPE) |
+| SplinterDB | [100+](https://openalex.org/works/W3042647542) | [730+](https://github.com/vmware/splinterdb) |
+| CrashMonkey | — | [210+](https://github.com/utsaslab/crashmonkey) |
+| MONeT | — | [170+](https://github.com/utsaslab/MONeT) |
+{: .table .table-striped }
