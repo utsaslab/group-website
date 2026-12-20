@@ -43,6 +43,17 @@ SplinterDB is a key-value store designed to take advantage of fast NVMe drives. 
 </details>
 
 <details markdown="1">
+<summary markdown="0">Facebook researchers propose protecting ZippyDB’s log with protocol-aware recovery</summary>
+
+{{ page.papers.par }}
+
+[Facebook engineers and their collaborators](https://www.usenix.org/conference/atc19/presentation/tai) built DIRECT, a system for recovering from storage errors, and tested it on ZippyDB using Facebook production traces.
+
+Their paper cites our work (reference 20) when describing how an extra log entry could protect [ZippyDB’s Paxos log](https://www.usenix.org/system/files/atc19-tai.pdf#page=8) and [HDFS metadata logs](https://www.usenix.org/system/files/atc19-tai.pdf#page=6) against bit errors. [Ram Alagappan](https://ramalagappan.github.io/) identifies this as an example of our research influencing Facebook’s designs. The paper leaves open whether Facebook deployed this specific safeguard.
+
+</details>
+
+<details markdown="1">
 <summary markdown="0">Meta accounts for data stalls in recommendation model training</summary>
 
 {{ page.papers.stalls }}
