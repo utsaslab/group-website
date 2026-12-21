@@ -3,6 +3,8 @@ title: "Impact"
 layout: gridlay
 permalink: /impact/
 papers:
+  power: "[PoWER Never Corrupts](https://www.usenix.org/conference/osdi25/presentation/leblanc) appeared at OSDI 2025. Hayley LeBlanc and Prof. Vijay Chidambaram at UT Austin coauthored the paper with researchers from Microsoft and MIT."
+  paio: "[PAIO](https://www.usenix.org/conference/fast22/presentation/macedo) appeared at FAST 2022. Prof. Vijay Chidambaram coauthored the paper with Ricardo Macedo, José Pereira and João Paulo of INESC TEC and the University of Minho, and Yusuke Tanimura and Jason Haga of Japan’s AIST."
   par: "[Protocol-Aware Recovery for Consensus-Based Storage](https://www.usenix.org/conference/fast18/presentation/alagappan) appeared at FAST 2018. Eric Lee and Prof. Vijay Chidambaram at UT Austin coauthored the paper with Ramnatthan Alagappan, Aishwarya Ganesan and colleagues at UW–Madison."
   splinter: "[SplinterDB](https://www.usenix.org/conference/atc20/presentation/conway) appeared at ATC 2020. Prof. Vijay Chidambaram coauthored the paper with researchers from VMware, Rutgers and Dropbox."
   stalls: "[Data Stalls](https://www.vldb.org/pvldb/vol14/p771-mohan.pdf) appeared at VLDB 2021. Jayashree Mohan and Prof. Vijay Chidambaram wrote the paper with Amar Phanishayee and Ashish Raniwala at Microsoft."
@@ -43,6 +45,15 @@ SplinterDB is a key-value store designed to take advantage of fast NVMe drives. 
 </details>
 
 <details markdown="1">
+<summary markdown="0">An Azure Storage prototype integrates CapybaraKV</summary>
+
+{{ page.papers.power }}
+
+The team used PoWER to verify that CapybaraKV, a key-value store for persistent memory, could recover after a crash. They [integrated CapybaraKV into a Rust prototype of an Azure Storage system](https://www.usenix.org/system/files/osdi25-leblanc.pdf#page=3) and [benchmarked it in Azure Storage’s test environment](https://www.usenix.org/system/files/osdi25-leblanc.pdf#page=14) on Windows with battery-backed memory.
+
+</details>
+
+<details markdown="1">
 <summary markdown="0">Facebook researchers propose protecting ZippyDB’s log with protocol-aware recovery</summary>
 
 {{ page.papers.par }}
@@ -50,6 +61,16 @@ SplinterDB is a key-value store designed to take advantage of fast NVMe drives. 
 [Facebook engineers and their collaborators](https://www.usenix.org/conference/atc19/presentation/tai) built DIRECT, a system for recovering from storage errors, and tested it on ZippyDB using Facebook production traces.
 
 Their paper cites our work (reference 20) when describing how an extra log entry could protect [ZippyDB’s Paxos log](https://www.usenix.org/system/files/atc19-tai.pdf#page=8) and [HDFS metadata logs](https://www.usenix.org/system/files/atc19-tai.pdf#page=6) against bit errors. [Ram Alagappan](https://ramalagappan.github.io/) identifies this as an example of our research influencing Facebook’s designs. The paper leaves open whether Facebook deployed this specific safeguard.
+
+</details>
+
+<details markdown="1">
+<summary markdown="0">CockroachDB and HashiCorp weigh recovery options for corrupted logs</summary>
+
+{{ page.papers.par }}
+
+* In a [CockroachDB storage engine discussion](https://github.com/cockroachdb/pebble/issues/453), developers used the paper’s example to explain how discarding a damaged log entry could cause an entire cluster to lose committed data.
+* [HashiCorp’s Raft log design notes](https://github.com/hashicorp/raft-wal/blob/main/README.md#published-paper-on-consensus-disk-recovery) compare the paper’s recovery strategy with their own. The team decided against recovering lost records from peer replicas because doing so would have required major changes to its Raft library.
 
 </details>
 
@@ -94,7 +115,16 @@ Our [CrashMonkey and ACE tests](https://github.com/utsaslab/crashmonkey/blob/mas
 
 </details>
 
-## Industry research benchmarks
+## Industry and research lab benchmarks
+
+<details markdown="1">
+<summary markdown="0">Researchers test PAIO on Japan’s ABCI supercomputer</summary>
+
+{{ page.papers.paio }}
+
+During his [internship at AIST](https://rgmacedo.github.io/files/general/rgmacedo-cv.pdf#page=2), Ricardo Macedo investigated how to guarantee storage bandwidth for jobs sharing an ABCI node. The team [tested PAIO with four TensorFlow jobs](https://www.usenix.org/system/files/fast22-macedo.pdf#page=13). PAIO maintained each job’s minimum bandwidth and shared spare capacity among active jobs. [Three jobs finished 39, 15 and 3 minutes sooner](https://www.usenix.org/system/files/fast22-macedo.pdf#page=14) than with fixed bandwidth limits.
+
+</details>
 
 <details markdown="1">
 <summary markdown="0">Alibaba Cloud benchmarks FlowCheck against CheckFreq</summary>
