@@ -3,6 +3,7 @@ title: "Impact"
 layout: gridlay
 permalink: /impact/
 papers:
+  pasha_tigon: "Yibo Huang, Newton Ni, Prof. Vijay Chidambaram, Emmett Witchel and Dixin Tang introduced [Pasha at CIDR 2025](https://vldb.org/cidrdb/papers/2025/p8-huang.pdf). They coauthored [Tigon at OSDI 2025](https://www.usenix.org/conference/osdi25/presentation/huang-yibo) with Haowei Chen and Yan Sun."
   power: "[PoWER Never Corrupts](https://www.usenix.org/conference/osdi25/presentation/leblanc) appeared at OSDI 2025. Hayley LeBlanc and Prof. Vijay Chidambaram at UT Austin coauthored the paper with researchers from Microsoft and MIT."
   paio: "[PAIO](https://www.usenix.org/conference/fast22/presentation/macedo) appeared at FAST 2022. Prof. Vijay Chidambaram coauthored the paper with Ricardo Macedo, José Pereira and João Paulo of INESC TEC and the University of Minho, and Yusuke Tanimura and Jason Haga of Japan’s AIST."
   par: "[Protocol-Aware Recovery for Consensus-Based Storage](https://www.usenix.org/conference/fast18/presentation/alagappan) appeared at FAST 2018. Eric Lee and Prof. Vijay Chidambaram at UT Austin coauthored the paper with Ramnatthan Alagappan, Aishwarya Ganesan and colleagues at UW–Madison."
@@ -145,6 +146,19 @@ Microsoft Research and collaborators ran our TACCL code to evaluate [TE-CCL (§6
 </details>
 
 ## Academic impact
+
+<details markdown="1">
+<summary markdown="0">XTRA builds on Tigon and its implementation of Pasha</summary>
+
+{{ page.papers.pasha_tigon }}
+
+Pasha describes how servers can share database records through CXL memory. [Tigon implements that architecture](https://github.com/ut-datasys/tigon). Three research teams used Tigon’s code or design in different ways.
+
+* [XTRA](https://github.com/cszjyang/xtra) built its prototype on Tigon’s code. The team reused the virtual machines and benchmark framework to compare XTRA with Tigon and Sundial-CXL under the same conditions.
+* [MEGALON](https://www.usenix.org/system/files/osdi26-hu-jiyu.pdf#page=5) ran Tigon’s public code to measure how throughput changed as more transactions accessed records on multiple servers.
+* [Prism](https://dassl-uiuc.github.io/pdfs/papers/prism.pdf#page=13) reimplemented Tigon’s index and cache coherence mechanism without the transaction layer to compare indexing performance.
+
+</details>
 
 <details markdown="1">
 <summary markdown="0">Mixtera evaluates data loading during pretraining</summary>
